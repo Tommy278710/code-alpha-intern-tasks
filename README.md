@@ -1,27 +1,44 @@
 # Code Alpha Internship Projects
 
-This repository contains selected project work completed during the Code Alpha internship.
+This repository contains two notebook projects completed during the Code Alpha internship.
 
 ## Projects
 
-### FAQ Chatbot
-
-A notebook-based chatbot project that works with a set of frequently asked questions and corresponding responses.
-
 ### Markov Chain Music Generation
 
-A notebook experiment that uses Markov chain transitions to generate sequences based on learned patterns.
+A symbolic music experiment that reads MIDI files, extracts note and chord events, builds a first-order Markov transition model and writes a generated sequence to a new MIDI file.
 
-## Technology
+Notebook: [markov_music_generation.ipynb](markov_music_generation.ipynb)
 
-- Python
-- Jupyter Notebook
-- Natural language processing concepts
-- Markov chains
+The MIDI files used by the notebook are stored in `datas/midi dataset`.
 
-## Running the Notebooks
+### Computer Science FAQ Chatbot
 
-Clone the repository and open the notebooks in Jupyter or Google Colab. Follow the cells in order and provide any required datasets or input files referenced by the notebooks.
+A retrieval-based chatbot that matches a user's question against a CSV collection of Computer Science questions. It uses TF-IDF vectorization and cosine similarity to select the closest stored answer.
+
+Notebook: [computer_science_faq_chatbot.ipynb](computer_science_faq_chatbot.ipynb)
+
+The question and answer data is stored in `mofe.csv`.
+
+## Setup
+
+Use Python 3.11 or a compatible supported version.
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment, then install the packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Open the notebooks with Jupyter or upload them to Google Colab. Run the cells in order.
+
+## Notes
+
+The music notebook uses a first-order Markov model, not an LSTM. The FAQ chatbot retrieves stored answers and does not generate new answers. Both projects are learning experiments and have clear limitations in sequence structure and question coverage.
 
 ## Repository
 
