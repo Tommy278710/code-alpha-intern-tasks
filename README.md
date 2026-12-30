@@ -10,7 +10,7 @@ A symbolic music experiment that reads MIDI files, extracts note and chord event
 
 Notebook: [markov_music_generation.ipynb](markov_music_generation.ipynb)
 
-The MIDI files used by the notebook are stored in `datas/midi dataset`.
+The MIDI files used by the notebook are stored in `data/midi dataset`.
 
 ### Computer Science FAQ Chatbot
 
